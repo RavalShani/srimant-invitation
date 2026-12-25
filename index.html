@@ -16,20 +16,20 @@
   <meta property="og:title" content="આરઝૂ અને આકાશ — ગોદ ભરાઈ આમંત્રણ">
   <meta property="og:description"
     content="સહર્ષ ખુશાલી સાથે આપ સૌને સ્નેહભર્યું આમંત્રણ! રવિવાર, ૭ ફેબ્રુઆરી ૨૦૨૭ | બપોરે ૧૨:૦૦ કલાકે | લુણવા.">
-  <meta property="og:image" content="assets/img/og-preview.jpg">
+  <meta property="og:url" content="https://srimant-invitation.vercel.app/">
+  <meta property="og:image" content="https://srimant-invitation.vercel.app/assets/img/og-preview.jpg">
+  <meta property="og:image:secure_url" content="https://srimant-invitation.vercel.app/assets/img/og-preview.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Godh Bharai Invitation of Aarzoo & Aakash">
-  <!-- Note: When deploying live, replace the og:image and og:url below with your full https:// domain! -->
-  <!-- <meta property="og:url" content="https://YOUR-DOMAIN.com/"> -->
 
   <!-- Twitter / Social Card Preview -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="આરઝૂ અને આકાશ — ગોદ ભરાઈ આમંત્રણ">
   <meta name="twitter:description"
     content="Sunday, 7 February 2027 • 12:00 PM • Lunva — Join us to shower love & blessings!">
-  <meta name="twitter:image" content="assets/img/og-preview.jpg">
+  <meta name="twitter:image" content="https://srimant-invitation.vercel.app/assets/img/og-preview.jpg">
 
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -43,35 +43,67 @@
   <!-- Floating Blessing Toast -->
   <div id="toast" role="status" aria-live="polite"></div>
 
-  <!-- Opening Magical Envelope Gate -->
+  <!-- Opening Royal Envelope Gate -->
   <div id="door" hidden>
-    <div class="sky-clouds" aria-hidden="true">
+    <div class="sky-clouds soft" aria-hidden="true">
       <span class="cloud c1"></span>
       <span class="cloud c2"></span>
       <span class="cloud c3"></span>
     </div>
+    <div class="door-glow" aria-hidden="true"></div>
     <div class="door-halo" aria-hidden="true"></div>
+    <div class="door-frame" aria-hidden="true">
+      <span class="df-corner tl"></span>
+      <span class="df-corner tr"></span>
+      <span class="df-corner bl"></span>
+      <span class="df-corner br"></span>
+    </div>
+    <div class="door-sparkles" aria-hidden="true">
+      <i class="ds s1"></i><i class="ds s2"></i><i class="ds s3"></i>
+      <i class="ds s4"></i><i class="ds s5"></i><i class="ds s6"></i>
+      <i class="ds s7"></i><i class="ds s8"></i>
+    </div>
     <img class="door-floral tl" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
     <img class="door-floral br" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
 
     <div class="door-content">
+      <div class="door-ganesh">
+        <span class="ganesh-aura" aria-hidden="true"></span>
+        <img src="assets/img/ganesh.png" alt="Shree Ganesh">
+      </div>
+
       <p class="door-mantra">॥ શ્રી ગણેશાય નમઃ ॥</p>
-      <h2 class="door-names" id="door-names">આરઝૂ અને આકાશ</h2>
-      <p class="door-sub" id="door-sub">Godh Bharai Celebration</p>
+
+      <div class="door-title-block">
+        <span class="door-kicker">ગોદ ભરાઈ મહોત્સવ</span>
+        <h2 class="door-names" id="door-names">આરઝૂ અને આકાશ</h2>
+        <div class="door-divider" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M12 2L14.6 9.4L22 12L14.6 14.6L12 22L9.4 14.6L2 12L9.4 9.4L12 2Z" />
+          </svg>
+          <span></span>
+        </div>
+        <p class="door-sub" id="door-sub">Godh Bharai of Aarzoo &amp; Aakash</p>
+        <p class="door-date" id="door-date">૭ ફેબ્રુઆરી ૨૦૨૭ &nbsp;•&nbsp; લુણવા</p>
+      </div>
 
       <button class="envelope-stage" id="envelope-btn" type="button" aria-label="આમંત્રણ ખોલો">
-        <span class="seal-pulse" aria-hidden="true"></span>
-        <span class="tap-badge" aria-hidden="true">Tap Me ✨</span>
+        <span class="env-aura" aria-hidden="true"></span>
+        <span class="env-shadow" aria-hidden="true"></span>
         <img class="env-closed" src="assets/img/envelope-closed.png" alt="Sealed lotus wax envelope">
-        <img class="env-flap" src="assets/img/envelope-flap.png" alt="" aria-hidden="true">
         <img class="env-open" src="assets/img/envelope-open.png" alt="" aria-hidden="true">
+        <span class="env-shine" aria-hidden="true"></span>
       </button>
 
       <button id="open" class="door-btn" type="button">
         <span>આમંત્રણ ખોલો</span>
-        <span class="btn-sparkle" aria-hidden="true">🌸</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
       </button>
-      <small class="door-hint">Open your royal Godh Bharai card</small>
+      <small class="door-hint">લિફાફા પર ટૅપ કરી શુભ આમંત્રણ ખોલો</small>
     </div>
   </div>
 

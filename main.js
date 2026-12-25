@@ -166,7 +166,7 @@ addEventListener('click', e => {
   if (!e.target.closest('a,button,.toy-island,.guess-btn')) burst(e.clientX, e.clientY, 18);
 });
 
-/* ---------- 3-Stage Animated Envelope Opening ---------- */
+/* ---------- Smooth Royal Envelope Opening ---------- */
 const door = $('#door');
 const rest = $('main');
 let opening = false;
@@ -175,21 +175,21 @@ const openEnvelope = () => {
   if (opening) return;
   opening = true;
 
-  door.classList.add('stage-flap');
-  burst(innerWidth / 2, innerHeight / 2, 26);
+  door.classList.add('stage-open');
+  burst(innerWidth / 2, innerHeight * 0.56, 52);
 
   setTimeout(() => {
-    door.classList.add('stage-open');
-    burst(innerWidth / 2, innerHeight * 0.45, 65);
-  }, 420);
+    burst(innerWidth * 0.3, innerHeight * 0.35, 22);
+    burst(innerWidth * 0.7, innerHeight * 0.35, 22);
+  }, 260);
 
   setTimeout(() => {
     door.classList.add('fade-out');
     rest.inert = false;
     document.body.style.overflow = '';
-    setTimeout(() => door.remove(), 900);
+    setTimeout(() => door.remove(), 950);
     showToast('આરઝૂ અને આકાશના ગોદ ભરાઈમાં આપનું સ્વાગત છે 🌸');
-  }, 1480);
+  }, 1150);
 };
 
 if (!calm && scrollY < 50 && !location.hash) {
