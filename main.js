@@ -193,7 +193,7 @@
       rest.inert = false;
       document.body.style.overflow = '';
       setTimeout(() => door.remove(), 950);
-      showToast('આરઝૂ અને આકાશના ગોદ ભરાઈમાં આપનું સ્વાગત છે 🌸');
+      showToast('આરઝૂ અને આકાશના સીમંતમાં આપનું સ્વાગત છે 🌸');
     }, 1150);
   };
 
