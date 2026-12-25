@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="gu">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>આરઝૂ અને આકાશ - ગોદ ભરાઈ</title>
+  <meta name="description"
+    content="આરઝૂ અને આકાશના આંગણે નવા મહેમાનની મીઠી વધાઈ! રવિવાર, ૭ ફેબ્રુઆરી ૨૦૨૭ | બપોરે ૧૨:૦૦ કલાકે | લુણવા.">
+  <meta name="theme-color" content="#ffe5ec">
+
+  <!-- Open Graph / WhatsApp Link Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Godh Bharai Invitation">
+  <meta property="og:locale" content="gu_IN">
+  <meta property="og:title" content="આરઝૂ અને આકાશ — ગોદ ભરાઈ આમંત્રણ">
+  <meta property="og:description"
+    content="સહર્ષ ખુશાલી સાથે આપ સૌને સ્નેહભર્યું આમંત્રણ! રવિવાર, ૭ ફેબ્રુઆરી ૨૦૨૭ | બપોરે ૧૨:૦૦ કલાકે | લુણવા.">
+  <meta property="og:image" content="assets/img/og-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Godh Bharai Invitation of Aarzoo & Aakash">
+  <!-- Note: When deploying live, replace the og:image and og:url below with your full https:// domain! -->
+  <!-- <meta property="og:url" content="https://YOUR-DOMAIN.com/"> -->
+
+  <!-- Twitter / Social Card Preview -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="આરઝૂ અને આકાશ — ગોદ ભરાઈ આમંત્રણ">
+  <meta name="twitter:description"
+    content="Sunday, 7 February 2027 • 12:00 PM • Lunva — Join us to shower love & blessings!">
+  <meta name="twitter:image" content="assets/img/og-preview.jpg">
+
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Scroll Progress Ribbon -->
+  <div id="progress" aria-hidden="true"><span></span></div>
+
+  <!-- Floating Blessing Toast -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Opening Magical Envelope Gate -->
+  <div id="door" hidden>
+    <div class="sky-clouds" aria-hidden="true">
+      <span class="cloud c1"></span>
+      <span class="cloud c2"></span>
+      <span class="cloud c3"></span>
+    </div>
+    <div class="door-halo" aria-hidden="true"></div>
+    <img class="door-floral tl" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
+    <img class="door-floral br" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
+
+    <div class="door-content">
+      <p class="door-mantra">॥ શ્રી ગણેશાય નમઃ ॥</p>
+      <h2 class="door-names" id="door-names">આરઝૂ અને આકાશ</h2>
+      <p class="door-sub" id="door-sub">Godh Bharai Celebration</p>
+
+      <button class="envelope-stage" id="envelope-btn" type="button" aria-label="આમંત્રણ ખોલો">
+        <span class="seal-pulse" aria-hidden="true"></span>
+        <span class="tap-badge" aria-hidden="true">Tap Me ✨</span>
+        <img class="env-closed" src="assets/img/envelope-closed.png" alt="Sealed lotus wax envelope">
+        <img class="env-flap" src="assets/img/envelope-flap.png" alt="" aria-hidden="true">
+        <img class="env-open" src="assets/img/envelope-open.png" alt="" aria-hidden="true">
+      </button>
+
+      <button id="open" class="door-btn" type="button">
+        <span>આમંત્રણ ખોલો</span>
+        <span class="btn-sparkle" aria-hidden="true">🌸</span>
+      </button>
+      <small class="door-hint">Open your royal Godh Bharai card</small>
+    </div>
+  </div>
+
+  <!-- Floating Dhol Music Pill -->
+  <button id="dhol" type="button" aria-pressed="false">ઢોલ વગાડો</button>
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <main>
+    <!-- ========== HERO: FAIRYTALE ARCH DOME ========== -->
+    <section id="top">
+      <div class="sky-clouds" aria-hidden="true">
+        <span class="cloud c1"></span>
+        <span class="cloud c2"></span>
+        <span class="cloud c3"></span>
+        <span class="cloud c4"></span>
+      </div>
+      <div class="hero-mandala" aria-hidden="true"></div>
+      <div class="twinkle-field" aria-hidden="true">
+        <i class="tw t1"></i><i class="tw t2"></i><i class="tw t3"></i>
+        <i class="tw t4"></i><i class="tw t5"></i><i class="tw t6"></i>
+      </div>
+
+      <img class="floral-corner top-left" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
+      <img class="floral-corner top-right" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
+
+      <!-- Hanging Swinging Golden Temple Bells (tap to ring!) -->
+      <button type="button" class="temple-bell bell-l" aria-label="Ring golden temple bell">
+        <img src="assets/img/temple-bell.png" alt="">
+      </button>
+      <button type="button" class="temple-bell bell-r" aria-label="Ring golden temple bell">
+        <img src="assets/img/temple-bell.png" alt="">
+      </button>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="ganesh-wrap">
+            <img src="assets/img/ganesh.png" alt="Shree Ganesh">
+          </div>
+          <p class="mantra-pill">॥ જય શ્રી અંબે માતાજી ॥</p>
+          <p class="kind-badge">✨ ગોદ ભરાઈ ✨</p>
+          <h1 id="names"></h1>
+          <p class="names2">ના આંગણે નવા મહેમાનની મીઠી વધાઈ</p>
+        </div>
+
+        <div class="hero-art">
+          <div class="mother-stage">
+            <div class="mother-dome">
+              <div class="dome-bg" aria-hidden="true"></div>
+              <img class="mother-img" src="assets/img/mother.png" alt="Expectant mother in pink and gold saree">
+            </div>
+            <div class="mother-pedestal" aria-hidden="true">
+              <span class="ped-top"></span>
+              <span class="ped-body"></span>
+            </div>
+            <img class="pedestal-flower-r" src="assets/img/floral-branch.png" alt="" aria-hidden="true">
+            <div class="stage-shadow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scalloped Cloud Wave Divider -->
+      <div class="wave wave-cream" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path
+            d="M0,65 C140,120 260,10 420,58 C590,110 710,16 880,62 C1040,105 1190,18 1340,56 C1390,68 1420,66 1440,60 L1440,110 L0,110 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ========== INVITATION: ROYAL PALACE WINDOW ========== -->
+    <section id="invite">
+      <div class="invite-stage reveal">
+        <div class="palace-window">
+          <img class="palace-arch-img" src="assets/img/palace-arch.png" alt="Watercolor royal palace arch"
+            loading="lazy">
+          <div class="invite-scroll">
+            <div class="scroll-seal" aria-hidden="true">🪷</div>
+            <p class="eyebrow">With Love &amp; Blessings</p>
+            <p class="big" id="invite-big"></p>
+            <p id="invite-sub"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="parade-track reveal-scale d1">
+        <img class="elephants-banner" src="assets/img/elephants-kalash.png"
+          alt="Royal elephants greeting a sacred lotus kalash" loading="lazy">
+      </div>
+
+      <div class="wave wave-blush" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,52 C180,108 320,8 500,60 C680,110 820,14 1020,64 C1180,104 1310,22 1440,56 L1440,110 L0,110 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ========== MAGIC NURSERY: FLOATING CLOUDS & TOYS ========== -->
+    <section id="baby">
+      <div class="sky-clouds soft" aria-hidden="true">
+        <span class="cloud c1"></span>
+        <span class="cloud c2"></span>
+        <span class="cloud c3"></span>
+      </div>
+
+      <div class="mobile-hang reveal-scale" title="Tap the mobile!">
+        <span class="mobile-glow" aria-hidden="true"></span>
+        <img src="assets/img/mobile.png" alt="Golden moon, stars and pearl cradle mobile" loading="lazy">
+      </div>
+
+      <p class="eyebrow reveal">A Little Miracle Is Coming</p>
+      <h2 class="cute-title reveal">ઝૂલે પારણું</h2>
+      <p class="sub reveal d1">નાનાં પગલાંની મીઠી રાહમાં...</p>
+
+      <div class="baby-centerpiece reveal-scale" role="button" tabindex="0" aria-label="Sleeping baby in floral basket">
+        <span class="baby-halo" aria-hidden="true"></span>
+        <img src="assets/img/sleeping-baby.png"
+          alt="Cute sleeping baby in a woven basket with teddy bear and pink flowers" loading="lazy">
+      </div>
+
+      <div class="nursery-islands">
+        <div class="toy-island toy-horse reveal d1" role="button" tabindex="0" aria-label="Rocking horse">
+          <div class="island-cloud">
+            <img src="assets/img/rocking-horse.png" alt="Cute rocking horse" loading="lazy">
+          </div>
+          <div class="island-tag">
+            <b>મીઠી સવારી</b>
+            <small>Sweet Dreams</small>
+          </div>
+        </div>
+
+        <div class="toy-island toy-teddy reveal d2" role="button" tabindex="0" aria-label="Teddy bear with blocks">
+          <div class="island-cloud">
+            <img src="assets/img/teddy-blocks.png" alt="Cute plush teddy bear with wooden blocks" loading="lazy">
+          </div>
+          <div class="island-tag">
+            <b>નાનકડું મહેમાન</b>
+            <small>Cuddles &amp; Joy</small>
+          </div>
+        </div>
+
+        <div class="toy-island toy-shoes reveal d3" role="button" tabindex="0" aria-label="Pink bow baby shoes">
+          <div class="island-cloud">
+            <img src="assets/img/baby-shoes.png" alt="Cute pink bow baby shoes" loading="lazy">
+          </div>
+          <div class="island-tag">
+            <b>નાનાં પગલાં</b>
+            <small>Little Steps</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cute Interactive Baby Prediction Poll -->
+      <div class="guess-box reveal">
+        <div class="guess-crown" aria-hidden="true">👑 🎀</div>
+        <h3>તમારું અનુમાન શું છે?</h3>
+        <p class="guess-sub">What's your cute guess for our little bundle of joy?</p>
+
+        <div class="guess-buttons">
+          <button type="button" class="guess-btn boy" data-team="boy">
+            <span class="g-ico" aria-hidden="true">👑</span>
+            <b>રાજકુમાર</b>
+            <small>Team Prince</small>
+          </button>
+          <button type="button" class="guess-btn girl" data-team="girl">
+            <span class="g-ico" aria-hidden="true">🎀</span>
+            <b>રાજકુમારી</b>
+            <small>Team Princess</small>
+          </button>
+        </div>
+
+        <div class="guess-bars" id="guess-bars" hidden>
+          <div class="bar-row">
+            <span>👑 રાજકુમાર</span>
+            <div class="track">
+              <div class="fill boy" id="fill-boy"></div>
+            </div>
+            <b id="pct-boy">50%</b>
+          </div>
+          <div class="bar-row">
+            <span>🎀 રાજકુમારી</span>
+            <div class="track">
+              <div class="fill girl" id="fill-girl"></div>
+            </div>
+            <b id="pct-girl">50%</b>
+          </div>
+          <p class="guess-msg" id="guess-msg"></p>
+        </div>
+      </div>
+
+      <div class="wave wave-gold" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,62 C200,12 360,112 560,54 C760,-4 920,104 1140,56 C1280,26 1380,48 1440,62 L1440,110 L0,110 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ========== TICKET COUNTDOWN & DETAILS ========== -->
+    <section id="place">
+      <div class="place-inner">
+        <div class="count reveal">
+          <p class="eyebrow">Counting Every Happy Heartbeat</p>
+          <h2 class="cute-title">પ્રસંગને આડે બાકી</h2>
+          <div class="tickets" role="timer">
+            <div class="ticket"><b id="d">૦</b><span>દિવસ</span></div>
+            <div class="ticket"><b id="h">૦</b><span>કલાક</span></div>
+            <div class="ticket"><b id="m">૦</b><span>મિનિટ</span></div>
+            <div class="ticket tick-sec"><b id="s">૦</b><span>સેકન્ડ</span></div>
+          </div>
+          <p class="done" hidden>શુભ પ્રસંગ સંપન્ન!</p>
+        </div>
+
+        <div class="spots">
+          <article class="spot-card reveal d1">
+            <div class="spot-ribbon">શુભ મુહૂર્ત</div>
+            <div class="spot-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="4" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+            </div>
+            <h3>શુભ પ્રસંગ</h3>
+            <p><b id="p-date"></b></p>
+            <p id="p-tithi"></p>
+            <p id="p-time"></p>
+            <button class="btn line" id="ics" type="button">📅 કેલેન્ડરમાં ઉમેરો</button>
+          </article>
+
+          <article class="spot-card reveal d2">
+            <div class="spot-ribbon">પધારજો</div>
+            <div class="spot-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z" />
+                <circle cx="12" cy="10" r="2.6" />
+              </svg>
+            </div>
+            <h3>સ્થળ</h3>
+            <p><b id="p-venue"></b></p>
+            <p id="p-addr"></p>
+            <a class="btn" id="p-map" href="#" target="_blank" rel="noopener">📍 નકશો ખોલો</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="wave wave-rose" aria-hidden="true">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+          <path d="M0,48 C180,104 340,14 540,62 C740,110 920,16 1140,60 C1280,88 1380,60 1440,46 L1440,110 L0,110 Z" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ========== KEEPSAKE LOVE LETTER (ટહુકો) ========== -->
+    <section id="note">
+      <div class="letter-wrap reveal">
+        <img class="note-floral left" src="assets/img/floral-branch.png" alt="" aria-hidden="true" loading="lazy">
+        <img class="note-floral right" src="assets/img/floral-branch.png" alt="" aria-hidden="true" loading="lazy">
+        <div class="letter-card">
+          <div class="wax-pin" aria-hidden="true">💌</div>
+          <p class="eyebrow">Sweet Little Note</p>
+          <h2>ટહુકો</h2>
+          <blockquote id="tahuko"></blockquote>
+          <footer id="tahuko-by"></footer>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAMILY RIBBON BADGES ========== -->
+    <section id="family" class="reveal"></section>
+
+    <!-- ========== GRAND CELEBRATION FINALE ========== -->
+    <section id="end">
+      <div class="sky-clouds soft" aria-hidden="true">
+        <span class="cloud c1"></span>
+        <span class="cloud c2"></span>
+      </div>
+      <img class="end-arch" src="assets/img/palace-arch.png" alt="" aria-hidden="true" loading="lazy">
+
+      <div class="end-inner reveal">
+        <img class="end-ganesh" src="assets/img/ganesh.png" alt="Shree Ganesh" loading="lazy">
+        <h2>પધારજો!</h2>
+        <p id="closing"></p>
+
+        <div class="firms" id="firms"></div>
+        <img class="end-elephants reveal-scale d1" src="assets/img/elephants-kalash.png"
+          alt="Royal elephants and lotus kalash" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
