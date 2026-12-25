@@ -1745,6 +1745,9 @@ a,
   gap: 10px;
   text-align: left;
 }
+.guess-bars[hidden] {
+  display: none;
+}
 
 .bar-row {
   display: grid;
