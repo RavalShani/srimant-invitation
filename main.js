@@ -27,7 +27,12 @@
   $('#p-map').href = CARD.mapUrl;
 
   $('#family').innerHTML = CARD.family
-    .map(f => `<div><h2>${f.title}</h2><ul>${f.names.map(n => `<li>${n}</li>`).join('')}</ul></div>`)
+    .map(f => {
+      const body = f.rows
+        ? f.rows.map(row => `<ul class="family-row">${row.map(n => `<li>${n}</li>`).join('')}</ul>`).join('')
+        : `<ul>${(f.names || []).map(n => `<li>${n}</li>`).join('')}</ul>`;
+      return `<div><h2>${f.title}</h2>${body}</div>`;
+    })
     .join('');
 
   $('#firms').innerHTML = CARD.firms
