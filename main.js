@@ -431,11 +431,11 @@
     showToast('કેલેન્ડર ઇવેન્ટ ડાઉનલોડ થઈ ગઈ! 📅');
   };
 
-  /* ---------- Interactive Mehsani Desi Dhol (MP3 + Authentic Synth Fallback) ---------- */
+  /* ---------- Interactive Music (Mangal_Bela.mp3) ---------- */
   let ac, noiseBuf, beat = 0, step = 0, usingFile = false;
-  const dholAudio = new Audio('assets/audio/mehsani-dhol.mp3');
+  const dholAudio = new Audio('assets/audio/Mangal_Bela.mp3');
   dholAudio.loop = true;
-  dholAudio.preload = 'none';
+  dholAudio.preload = 'metadata';
   dholAudio.volume = 0.85;
 
   function ensureNoise() {
