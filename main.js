@@ -171,7 +171,7 @@
     if (!e.target.closest('a,button,.toy-island,.guess-btn')) burst(e.clientX, e.clientY, 18);
   });
 
-  /* ---------- Smooth Royal Envelope Opening ---------- */
+  /* ---------- Royal Palace Intro Opening ---------- */
   const door = $('#door');
   const rest = $('main');
   let opening = false;
@@ -180,21 +180,31 @@
     if (opening) return;
     opening = true;
 
+    // Step 1: Temple bells chime + golden ripple + arch begins flying toward camera!
     door.classList.add('stage-open');
-    burst(innerWidth / 2, innerHeight * 0.56, 52);
+    document.body.classList.add('hero-behind');
+    playBellChime();
+    burst(innerWidth / 2, innerHeight * 0.56, 62);
 
+    // Step 2: Twin petal & star showers as you walk through the royal palace arch
     setTimeout(() => {
-      burst(innerWidth * 0.3, innerHeight * 0.35, 22);
-      burst(innerWidth * 0.7, innerHeight * 0.35, 22);
-    }, 260);
+      burst(innerWidth * 0.2, innerHeight * 0.35, 30);
+      burst(innerWidth * 0.8, innerHeight * 0.35, 30);
+    }, 280);
 
+    // Step 3: Radiant bloom reveals the live Srimant website seamlessly
     setTimeout(() => {
       door.classList.add('fade-out');
+      document.body.classList.add('hero-reveal');
       rest.inert = false;
       document.body.style.overflow = '';
-      setTimeout(() => door.remove(), 950);
+      burst(innerWidth / 2, innerHeight * 0.22, 34);
+      setTimeout(() => {
+        document.body.classList.remove('hero-behind', 'hero-reveal');
+        door.remove();
+      }, 950);
       showToast('આરઝૂ અને આકાશના સીમંતમાં આપનું સ્વાગત છે 🌸');
-    }, 1150);
+    }, 760);
   };
 
   if (!calm && scrollY < 50 && !location.hash) {
@@ -203,7 +213,8 @@
     document.body.style.overflow = 'hidden';
     $('#open').focus({ preventScroll: true });
     $('#open').onclick = openEnvelope;
-    $('#envelope-btn').onclick = openEnvelope;
+    const envBtn = $('#envelope-btn');
+    if (envBtn) envBtn.onclick = openEnvelope;
   } else {
     door.remove();
   }
